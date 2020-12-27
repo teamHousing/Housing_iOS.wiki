@@ -1,2 +1,2 @@
-- [코딩 컨벤션]()
-- [폴더링]()
+- [코딩 컨벤션](https://github.com/teamHousing/Housing_iOS/wiki/coding-covention)
+- [폴더링](https://github.com/teamHousing/Housing_iOS/wiki/foldering)
