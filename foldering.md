@@ -1,32 +1,20 @@
 ~~~
 - Housing/
   ├── Util/
-  │   └── Delegate/
   ├── Supports/
+  │   ├── ...
+  │   ├── LaunchScreen.storyboard
+  │   ├── Assets.xcassets
+  │   └── Info.plist
   ├── Network/
   ├── Global/
-  ├── Global/
-  ├── GlobalExtensions/
-  │   ├── Delegate/
-  │   │     │── SceneDelegate.swift
-  │   │     └── AppDelegate.swift
   │   ├── Enums/
   │   │     └── Font+.swift
-  │   ├── Extensions/
-  │   │     │── ...swift
-  │   │     └── UIView+.swift
-  │   ├── Models/
-  │   │     │── ....swift
-  │   │     └── Model.swift
-  │   ├── Resources/
-  │   │     │── Assets.xcassets
-  │   │     └── LaunchScreen.storyboard
-  │   ├── Service/
-  │   │     │── ....swift
-  │   │     └── APIConstants.swift
-  │   └── Supporting Files/
-  │         └── Info.plist
-  ├── Secene/
+  │   └── Extensions/
+  │         │── ...swift
+  │         └── UIView+.swift
+  ├── Configuration/
+  ├── Screens/
   │   └── View/
   │    	├── Cell/
   │     │   └── TableviewCell / CollectionviewCell.swift
@@ -34,7 +22,6 @@
   │     │   └── View.storyboard
   │     └── ViewControllers/
   │         └── ViewVC.swift
-  ├── README.md/
   ├── Housing.xcdatamodeld/
   └── Housing.xcodeproj/
 
